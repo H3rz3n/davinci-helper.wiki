@@ -18,5 +18,6 @@
 - Initial support for Ubuntu
 - Initial support for Linux Mint
 - Initial support for PopOS
-- Initial support for Debian
-**Update ETA : Early 2025 **
+- Initial support for Debian  
+
+**Update ETA : Early 2025**
