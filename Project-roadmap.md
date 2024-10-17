@@ -1,5 +1,3 @@
-# Project roadmap
-
 <p align="center">
   <img src="https://github.com/H3rz3n/davinci-helper/blob/main/screenshot/git_hub_thumbnail.png?raw=true" alt="Banner" width="600"/>
 
