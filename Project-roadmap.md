@@ -7,7 +7,6 @@
 ## Version 2.5
 ### 🚀 Features 
 - Adding a tool to simplify the installation and detection of custom fonts in DaVinci Resolve
-- Better settings management
 
 **Update ETA : End of November 2024**
 
