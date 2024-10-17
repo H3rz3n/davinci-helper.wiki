@@ -7,6 +7,7 @@
 ## Version 2.5
 ### 🚀 Features 
 - Adding a tool to simplify the installation and detection of custom fonts in DaVinci Resolve
+- Adding french translation
 
 **Update ETA : End of November 2024**
 
@@ -18,5 +19,6 @@
 - Initial support for Linux Mint
 - Initial support for PopOS
 - Initial support for Debian  
+- Adding support for spanish localization
 
 **Update ETA : Early 2025**
