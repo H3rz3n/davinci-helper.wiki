@@ -7,7 +7,7 @@
 ## Version 2.5
 ### 🚀 Features 
 - Adding a tool to simplify the installation and detection of custom fonts in DaVinci Resolve
-- Adding french translation
+- Adding support for french localization
 
 **Update ETA : End of November 2024**
 
@@ -20,5 +20,7 @@
 - Initial support for PopOS
 - Initial support for Debian  
 - Adding support for spanish localization
+- Adding support for german localization
+
 
 **Update ETA : Early 2025**
