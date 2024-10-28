@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/H3rz3n/davinci-helper/blob/main/screenshot/git_hub_thumbnail.png?raw=true" alt="Banner" width="600"/>
+  <img src="https://github.com/H3rz3n/davinci-helper/blob/main/screenshot/git_hub_wiki_thumbnail.png?raw=true" alt="Banner" width="600"/>
 
 </p>
 
