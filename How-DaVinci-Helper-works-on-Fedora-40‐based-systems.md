@@ -16,6 +16,13 @@ Since Fedora 40, the DaVinci Resolve official installer file `DaVinci_Resolve_1x
 On Fedora 40 and laters systems zlib is no longer available because was replace by zlib2, that offers the same functionalities, but DaVinci Resolve is not able to recognize the different name and this will produce and error pop-up that stops us from starting the installer.
 
 ## How does the "Apply post installation fix" section work ?
+After the installation of DaVinci Resolve is necessary to to (re)move some of the libraries that are inside the his installation folder. It's necessary to do it because if Resolve uses his own libraries it will trigger conflics with the system one.  
+  
+DaVinci Helper does not remove any library, instead the app will create a secure folder inside the Resolve directory where move all the problematic libraries. In this way the conflics are avoided and the libraries are to removed if they will be necessary for some unknown reasons. 
+  
+When this function is used the following steps are performed:
+- Creation of the `disabled_libraries` folder inside the `/opt/resolve/libs/` directory
+- Moving inside the `disabled_libraries` folder the `libglib*`, `libgio*` and `libgmodule*` libraries from the `opt/resolve/libs` folder
 
 
 ## How does the "Check and install GPU drivers" section work ?
