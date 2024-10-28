@@ -1,5 +1,5 @@
 ## What version of DaVinci Helper and Fedora are covered by this page ?
-This page will cover how DaVinci Helper v2.x.x works on Fedora 40 and Fedora 40-based systems (like Nobara 40).
+This page will cover how DaVinci Helper `v2.x.x` works on Fedora 40 and Fedora 40-based systems (like Nobara 40).
 
 ## How does the "Install missing dependencies" section work ?
 Thanks to the Linux community we know that Fedora 40 need the following libraries to be able to correctly run DaVinci Resolve : 
