@@ -7,6 +7,7 @@
 ### 🚀 Features 
 - Improving GPU driver installation
 - Improving video converter performance
+- Improving general performance
 
 **Update ETA : End of November 2024**
 
