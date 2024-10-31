@@ -3,6 +3,13 @@
 
 </p>
 
+## Version 2.1
+### 🚀 Features 
+- Improving GPU driver installation
+- Improving video converter performance
+
+**Update ETA : End of November 2024**
+
 
 ## Version 2.5
 ### 🚀 Features 
@@ -10,7 +17,7 @@
 - Adding support for notifications
 - Adding french localization
 
-**Update ETA : End of November 2024**
+**Update ETA : End of December 2024**
 
 
 
