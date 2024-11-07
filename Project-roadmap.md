@@ -16,6 +16,7 @@
 ### 🚀 Features 
 - Adding a tool to simplify the installation and detection of custom fonts in DaVinci Resolve
 - Adding support for notifications
+- Adding support for DistroBox
 - Adding french localization
 
 **Update ETA : End of December 2024**
