@@ -8,6 +8,7 @@
 - Improving GPU driver installation
 - Improving video converter performance
 - Improving general performance
+- Adding a CLI version compatible with DistroBox
 
 **Update ETA : End of November 2024**
 
@@ -16,7 +17,7 @@
 ### 🚀 Features 
 - Adding a tool to simplify the installation and detection of custom fonts in DaVinci Resolve
 - Adding support for notifications
-- Adding support for DistroBox
+- Adding GUI support for DistroBox
 - Adding french localization
 
 **Update ETA : End of December 2024**
