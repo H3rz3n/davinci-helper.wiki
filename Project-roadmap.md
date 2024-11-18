@@ -3,7 +3,7 @@
 
 </p>
 
-## Version 2.1
+## Version 2.2
 ### 🚀 Features 
 - Improving GPU driver installation
 - Improving video converter performance
