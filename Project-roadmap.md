@@ -5,10 +5,12 @@
 
 ## Version 2.3
 ### 🚀 Features 
+- Adding a CLI version compatible with DistroBox
+
+###🌟 Enhancements
 - Improving GPU driver installation
 - Improving video converter performance
 - Improving general performance
-- Adding a CLI version compatible with DistroBox
 
 **Update ETA : End of December 2024**
 
