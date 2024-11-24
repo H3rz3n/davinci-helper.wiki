@@ -3,14 +3,14 @@
 
 </p>
 
-## Version 2.2
+## Version 2.3
 ### 🚀 Features 
 - Improving GPU driver installation
 - Improving video converter performance
 - Improving general performance
 - Adding a CLI version compatible with DistroBox
 
-**Update ETA : End of November 2024**
+**Update ETA : End of December 2024**
 
 
 ## Version 2.5
