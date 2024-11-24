@@ -7,7 +7,7 @@
 ### 🚀 Features 
 - Adding a CLI version compatible with DistroBox
 
-###🌟 Enhancements
+### 🌟 Enhancements
 - Improving GPU driver installation
 - Improving video converter performance
 - Improving general performance
