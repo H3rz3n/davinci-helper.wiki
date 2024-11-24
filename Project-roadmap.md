@@ -20,7 +20,7 @@
 - Adding GUI support for DistroBox
 - Adding french localization
 
-**Update ETA : End of December 2024**
+**Update ETA : End of January 2025**
 
 
 
