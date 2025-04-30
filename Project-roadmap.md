@@ -36,4 +36,4 @@
 - Adding german localization
 
 
-**Update ETA : Early 2025**
+**Update ETA : March 2026**
