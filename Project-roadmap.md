@@ -3,7 +3,7 @@
 
 </p>
 
-## Version 2.3
+## Version 2.5
 ### 🚀 Features 
 - Adding a CLI version compatible with DistroBox
 
@@ -12,17 +12,17 @@
 - Improving video converter performance
 - Improving general performance
 
-**Update ETA : End of December 2024**
+**Update ETA : End of September 2025**
 
 
-## Version 2.5
+## Version 2.6
 ### 🚀 Features 
 - Adding a tool to simplify the installation and detection of custom fonts in DaVinci Resolve
 - Adding support for notifications
 - Adding GUI support for DistroBox
 - Adding french localization
 
-**Update ETA : End of January 2025**
+**Update ETA : End of January 2026**
 
 
 
